@@ -44,3 +44,4 @@ target-version = "py311"
 python_version = "3.11"
 strict = false
 warn_return_any = true
+files = ["src", "tests", "examples"]
