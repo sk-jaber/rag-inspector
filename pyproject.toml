@@ -28,7 +28,7 @@ dev = [
 ]
 
 [project.scripts]
-rag-inspector = "rag_inspector.cli.main:app"
+rag-inspector = "rag_inspector.cli.main:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/rag_inspector"]
